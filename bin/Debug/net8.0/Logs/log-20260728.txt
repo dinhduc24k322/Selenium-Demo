@@ -1,0 +1,26 @@
+2026-07-28 14:39:49.566 [INF] ========== Start Test ==========
+2026-07-28 14:39:50.700 [INF] Open Chrome
+2026-07-28 14:39:50.745 [INF] Navigate to Login Page
+2026-07-28 14:39:53.197 [INF] Click tab 'Tài khoản'
+2026-07-28 14:39:53.825 [INF] Enter Email
+2026-07-28 14:40:04.278 [ERR] OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='email' or @type='email' or contains(@placeholder, 'Email')]"}
+  (Session info: chrome=150.0.7871.187); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__6_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at SignIn.Run() in D:\Test Automation\SeleniumDemo\SignIn.cs:line 28
+2026-07-28 14:40:05.077 [INF] ========== End Test ==========
+2026-07-28 15:11:11.075 [INF] ========== Start Test ==========
+2026-07-28 15:11:12.950 [INF] Open Chrome
+2026-07-28 15:11:12.997 [INF] Navigate to Login Page
+2026-07-28 15:11:18.589 [INF] Click tab 'Tài khoản'
+2026-07-28 15:11:18.916 [INF] Enter Email
+2026-07-28 15:11:19.127 [INF] Enter Password
+2026-07-28 15:11:19.852 [INF] Click Login
+2026-07-28 15:11:20.070 [INF] Waiting for login result...
+2026-07-28 15:11:25.072 [INF] Login completed
+2026-07-28 15:11:25.374 [INF] ========== End Test ==========

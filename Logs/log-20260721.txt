@@ -1,0 +1,328 @@
+2026-07-21 09:35:01.160 [INF] ========== Start Test ==========
+2026-07-21 09:35:40.133 [INF] ========== End Test ==========
+2026-07-21 09:36:54.691 [INF] ========== Start Test ==========
+2026-07-21 09:43:00.248 [INF] ========== Start Test ==========
+2026-07-21 09:43:05.519 [INF] Waiting for loading to disappear: By.CssSelector: .loading
+2026-07-21 09:43:05.542 [INF] Loading disappeared.
+2026-07-21 09:43:05.544 [INF] Waiting for element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 09:43:05.562 [INF] Clicking element.
+2026-07-21 09:43:05.836 [INF] Clicked successfully.
+2026-07-21 09:43:05.843 [INF] Waiting for element: By.Name: email
+2026-07-21 09:43:05.880 [INF] Typing text: 0909890099
+2026-07-21 09:43:06.481 [INF] Typed successfully.
+2026-07-21 09:43:06.483 [INF] Waiting for element: By.Name: password
+2026-07-21 09:43:06.724 [INF] Typing text: D123456789
+2026-07-21 09:43:07.487 [INF] Typed successfully.
+2026-07-21 09:43:07.488 [INF] Waiting for element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-21 09:43:07.504 [INF] Clicking element.
+2026-07-21 09:43:07.649 [INF] Clicked successfully.
+2026-07-21 09:43:37.656 [INF] ========== End Test ==========
+2026-07-21 09:45:49.787 [INF] ========== Start Test ==========
+2026-07-21 09:45:53.238 [INF] Waiting for loading to disappear: By.CssSelector: .loading
+2026-07-21 09:45:53.263 [INF] Loading disappeared.
+2026-07-21 09:45:53.265 [INF] Waiting for element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 09:45:53.291 [INF] Clicking element.
+2026-07-21 09:45:53.568 [INF] Clicked successfully.
+2026-07-21 09:45:53.575 [INF] Waiting for element: By.Name: email
+2026-07-21 09:45:54.121 [INF] Typing text: 0909890099
+2026-07-21 09:45:54.330 [INF] Typed successfully.
+2026-07-21 09:45:54.332 [INF] Waiting for element: By.Name: password
+2026-07-21 09:45:54.348 [INF] Typing text: D123456789
+2026-07-21 09:45:54.516 [INF] Typed successfully.
+2026-07-21 09:45:54.517 [INF] Waiting for element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-21 09:45:54.534 [INF] Clicking element.
+2026-07-21 09:45:54.694 [INF] Clicked successfully.
+2026-07-21 09:46:24.697 [INF] ========== End Test ==========
+2026-07-21 10:20:06.577 [INF] ========== Start Test ==========
+2026-07-21 10:20:11.892 [INF] Waiting for loading to disappear: By.CssSelector: .loading
+2026-07-21 10:20:12.499 [INF] Loading disappeared.
+2026-07-21 10:20:12.500 [INF] Waiting for element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:20:12.950 [INF] Clicking element.
+2026-07-21 10:20:13.512 [INF] Clicked successfully.
+2026-07-21 10:20:13.522 [INF] Waiting for element: By.Name: email
+2026-07-21 10:20:13.882 [INF] Typing text: 0909890099
+2026-07-21 10:20:15.243 [INF] Typed successfully.
+2026-07-21 10:20:15.244 [INF] Waiting for element: By.Name: password
+2026-07-21 10:20:15.316 [INF] Typing text: D123456789
+2026-07-21 10:20:15.621 [INF] Typed successfully.
+2026-07-21 10:20:15.623 [INF] Waiting for element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-21 10:20:15.644 [INF] Clicking element.
+2026-07-21 10:20:15.795 [INF] Clicked successfully.
+2026-07-21 10:20:45.801 [INF] ========== End Test ==========
+2026-07-21 10:22:48.279 [INF] ========== Start Test ==========
+2026-07-21 10:22:51.854 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:22:51.874 [INF] WaitFind: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:22:51.909 [INF] Click
+2026-07-21 10:22:52.911 [INF] WaitFind: By.Name: email
+2026-07-21 10:23:29.809 [INF] ========== Start Test ==========
+2026-07-21 10:23:33.568 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:23:33.790 [INF] WaitFind: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:23:33.867 [INF] Click
+2026-07-21 10:23:34.058 [INF] WaitFind: By.Name: email
+2026-07-21 10:23:43.567 [ERR] WaitFind: By.Name: email failed
+OpenQA.Selenium.WebDriverException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=150.0.7871.129)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__6_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:24:01.478 [INF] ========== Start Test ==========
+2026-07-21 10:24:04.933 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:24:04.955 [INF] WaitFind: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:24:04.973 [INF] Click
+2026-07-21 10:24:05.140 [INF] WaitFind: By.Name: email
+2026-07-21 10:24:05.224 [INF] Type: 0909890099
+2026-07-21 10:24:06.036 [INF] WaitFind: By.Name: password
+2026-07-21 10:24:06.087 [INF] Type: D123456789
+2026-07-21 10:24:07.177 [INF] grecaptcha: object
+2026-07-21 10:24:07.183 [INF] WaitFind: By.CssSelector: form button
+2026-07-21 10:24:07.507 [INF] Click
+2026-07-21 10:24:37.705 [INF] ========== End Test ==========
+2026-07-21 10:25:41.204 [INF] ========== Start Test ==========
+2026-07-21 10:25:45.369 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:25:45.390 [INF] WaitFind: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:25:45.412 [INF] Click
+2026-07-21 10:25:46.415 [INF] WaitFind: By.Name: email
+2026-07-21 10:26:16.646 [ERR] WaitFind: By.Name: email failed
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 30 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name ="email"]"}
+  (Session info: chrome=150.0.7871.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__6_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:26:49.078 [INF] ========== Start Test ==========
+2026-07-21 10:26:52.465 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:26:52.495 [INF] WaitFind: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-21 10:26:52.515 [INF] Click
+2026-07-21 10:26:53.078 [INF] WaitFind: By.Name: email
+2026-07-21 10:27:23.296 [ERR] WaitFind: By.Name: email failed
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 30 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name ="email"]"}
+  (Session info: chrome=150.0.7871.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__6_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:37:40.798 [INF] ========== Start Test ==========
+2026-07-21 10:37:45.098 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:37:45.120 [INF] WaitFind: By.XPath: //*[contains(text(), 'Đăng nhập')]
+2026-07-21 10:37:45.145 [INF] Click
+2026-07-21 10:37:45.237 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:37:45.255 [INF] Type: 0909890099
+2026-07-21 10:37:45.384 [INF] WaitFind: By.Name: password
+2026-07-21 10:38:15.476 [ERR] WaitFind: By.Name: password failed
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 30 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name ="password"]"}
+  (Session info: chrome=150.0.7871.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__6_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:39:59.288 [INF] ========== Start Test ==========
+2026-07-21 10:40:02.796 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:40:02.819 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:40:02.843 [INF] Click
+2026-07-21 10:40:03.872 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:40:21.039 [INF] Type: 0909890099
+2026-07-21 10:40:21.184 [INF] WaitFind: By.Name: password
+2026-07-21 10:40:51.496 [ERR] WaitFind: By.Name: password failed
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 30 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name ="password"]"}
+  (Session info: chrome=150.0.7871.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:45:45.164 [INF] ========== Start Test ==========
+2026-07-21 10:45:48.681 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:45:56.678 [INF] ========== End Test ==========
+2026-07-21 10:47:35.371 [INF] ========== Start Test ==========
+2026-07-21 10:47:49.215 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:47:49.235 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:47:49.256 [INF] Click
+2026-07-21 10:47:49.407 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:47:49.430 [INF] Type: 0909890099
+2026-07-21 10:47:49.605 [INF] WaitFind: By.Name: password
+2026-07-21 10:47:49.623 [INF] Type: D123456789
+2026-07-21 10:47:54.996 [INF] ========== End Test ==========
+2026-07-21 10:48:01.689 [INF] ========== Start Test ==========
+2026-07-21 10:48:06.193 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:48:06.213 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:48:06.238 [INF] Click
+2026-07-21 10:48:06.353 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:48:06.421 [INF] Type: 0909890099
+2026-07-21 10:48:07.245 [INF] WaitFind: By.Name: password
+2026-07-21 10:48:07.314 [INF] Type: D123456789
+2026-07-21 10:48:12.868 [INF] ========== End Test ==========
+2026-07-21 10:48:30.815 [INF] ========== Start Test ==========
+2026-07-21 10:48:35.205 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:48:35.235 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:48:35.315 [INF] Click
+2026-07-21 10:48:36.331 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:48:53.532 [INF] Type: 0909890099
+2026-07-21 10:48:53.753 [INF] WaitFind: By.Name: password
+2026-07-21 10:49:48.399 [INF] ========== Start Test ==========
+2026-07-21 10:49:52.070 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:49:52.091 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:49:52.115 [INF] Click
+2026-07-21 10:49:53.154 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:50:10.755 [INF] Type: 0909890099
+2026-07-21 10:50:10.988 [INF] WaitFind: By.Name: password
+2026-07-21 10:50:41.330 [ERR] WaitFind: By.Name: password failed
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 30 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"*[name ="password"]"}
+  (Session info: chrome=150.0.7871.129); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__1(IWebDriver d) in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at Actions.<>c__DisplayClass3_0.<WaitFind>b__0() in D:\Test Automation\SeleniumDemo\Actions.cs:line 39
+   at Actions.Execute[T](Func`1 action, String actionName) in D:\Test Automation\SeleniumDemo\Actions.cs:line 12
+2026-07-21 10:53:30.169 [INF] ========== Start Test ==========
+2026-07-21 10:53:34.532 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:53:42.307 [INF] ========== End Test ==========
+2026-07-21 10:53:51.553 [INF] ========== Start Test ==========
+2026-07-21 10:53:54.891 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:53:54.913 [INF] WaitFind: By.XPath: //*[self::div or self::button or self::span][contains(text(), 'Tài khoản')]
+2026-07-21 10:53:54.934 [INF] Click
+2026-07-21 10:53:55.931 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:54:07.495 [INF] Type: 0909890099
+2026-07-21 10:54:07.705 [INF] WaitFind: By.Name: password
+2026-07-21 10:54:09.567 [INF] Type: D123456789
+2026-07-21 10:54:40.071 [INF] ========== End Test ==========
+2026-07-21 10:55:56.041 [INF] ========== Start Test ==========
+2026-07-21 10:55:59.592 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:56:00.256 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:56:00.493 [INF] Type: 0909890099
+2026-07-21 10:56:00.687 [INF] WaitFind: By.Name: password
+2026-07-21 10:56:00.754 [INF] Type: D123456789
+2026-07-21 10:56:32.544 [INF] ========== End Test ==========
+2026-07-21 10:56:42.783 [INF] ========== Start Test ==========
+2026-07-21 10:56:46.384 [INF] WaitLoadingDisappear: By.CssSelector: .loading
+2026-07-21 10:56:46.411 [INF] WaitFind: By.XPath: //input[@name='email' or @type='email' or contains(@placeholder, 'Email') or contains(@placeholder, 'điện thoại')]
+2026-07-21 10:56:46.433 [INF] Type: 0909890099
+2026-07-21 10:56:46.590 [INF] WaitFind: By.Name: password
+2026-07-21 11:01:39.124 [INF] ========== Start Test ==========
+2026-07-21 11:01:56.039 [INF] ========== End Test ==========
+2026-07-21 11:04:24.238 [INF] ========== Start Test ==========
+2026-07-21 11:04:40.193 [INF] ========== End Test ==========
+2026-07-21 11:09:36.087 [INF] ========== Start Test ==========
+2026-07-21 11:09:54.297 [INF] ========== End Test ==========
+2026-07-21 11:10:25.582 [INF] ========== Start Test ==========
+2026-07-21 11:13:13.530 [INF] ========== End Test ==========
+2026-07-21 11:13:39.537 [INF] ========== Start Test ==========
+2026-07-21 11:14:30.891 [INF] ========== Start Test ==========
+2026-07-21 11:14:56.424 [INF] ========== Start Test ==========
+2026-07-21 11:17:02.230 [INF] ========== Start Test ==========
+2026-07-21 11:17:25.630 [INF] ========== End Test ==========
+2026-07-21 11:17:48.712 [INF] ========== Start Test ==========
+2026-07-21 11:18:15.131 [INF] ========== End Test ==========
+2026-07-21 11:18:32.934 [INF] ========== Start Test ==========
+2026-07-21 11:19:04.596 [INF] ========== End Test ==========
+2026-07-21 11:19:47.259 [INF] ========== Start Test ==========
+2026-07-21 11:20:21.144 [INF] ========== End Test ==========
+2026-07-21 11:20:51.879 [INF] ========== Start Test ==========
+2026-07-21 11:21:35.856 [INF] ========== End Test ==========
+2026-07-21 11:22:03.234 [INF] ========== Start Test ==========
+2026-07-21 11:22:40.966 [INF] ========== End Test ==========
+2026-07-21 11:28:49.761 [INF] ========== Start Test ==========
+2026-07-21 11:29:27.255 [INF] ========== End Test ==========
+2026-07-21 11:53:53.783 [INF] ========== Start Test ==========
+2026-07-21 11:54:08.191 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 11:54:18.479 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 11:54:29.702 [INF] ========== End Test ==========
+2026-07-21 11:56:54.516 [INF] ========== Start Test ==========
+2026-07-21 11:57:20.385 [INF] ========== Start Test ==========
+2026-07-21 11:57:30.743 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 11:57:41.033 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 11:57:52.263 [INF] ========== End Test ==========
+2026-07-21 11:59:12.481 [INF] ========== Start Test ==========
+2026-07-21 11:59:26.934 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 11:59:37.224 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 12:00:00.281 [INF] ========== Start Test ==========
+2026-07-21 12:00:11.384 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 12:00:21.680 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 12:00:32.881 [INF] ========== End Test ==========
+2026-07-21 12:00:37.927 [INF] ========== Start Test ==========
+2026-07-21 13:03:43.575 [INF] ========== Start Test ==========
+2026-07-21 13:03:59.379 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 13:04:09.706 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 13:04:20.937 [INF] ========== End Test ==========
+2026-07-21 13:12:41.084 [INF] ========== Start Test ==========
+2026-07-21 13:12:53.734 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 13:13:04.041 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 13:13:15.345 [INF] ========== End Test ==========
+2026-07-21 13:15:59.951 [INF] ========== Start Test ==========
+2026-07-21 13:16:22.854 [INF] ========== Start Test ==========
+2026-07-21 13:16:49.799 [INF] ========== Start Test ==========
+2026-07-21 13:17:00.526 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 13:17:10.877 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 13:17:22.121 [INF] ========== End Test ==========
+2026-07-21 13:18:28.759 [INF] ========== Start Test ==========
+2026-07-21 13:18:39.875 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 13:18:50.179 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 13:19:01.379 [INF] ========== End Test ==========
+2026-07-21 13:24:44.892 [INF] ========== Start Test ==========
+2026-07-21 13:24:44.973 [INF] ========== Start Test ==========
+2026-07-21 13:24:44.977 [INF] Đang xóa profile cũ...
+2026-07-21 13:24:45.252 [INF] Đã xóa profile cũ.
+2026-07-21 13:24:56.766 [INF] Đang chờ reCAPTCHA v3 sinh Token...
+2026-07-21 13:25:07.064 [WRN] -> Không thấy reCAPTCHA token trong 10s, tiếp tục thử Submit...
+2026-07-21 13:25:18.250 [INF] ========== End Test ==========

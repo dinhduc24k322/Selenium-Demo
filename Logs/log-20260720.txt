@@ -1,0 +1,212 @@
+2026-07-20 10:44:06.925 +07:00 [INF] === Start Test ===
+2026-07-20 10:44:28.193 +07:00 [INF] === End Test ===
+2026-07-20 13:39:43 [Information] ===== Test Started =====
+2026-07-20 13:39:44 [Information] Open website
+2026-07-20 13:39:48 [Information] Click Sign In by Phone
+2026-07-20 13:39:49 [Information] Input username
+2026-07-20 13:39:49 [Information] Typing: 0909890099
+2026-07-20 13:39:52 [Information] Input password
+2026-07-20 13:39:52 [Information] Typing: D123456789
+2026-07-20 13:39:56 [Information] Click Login button
+2026-07-20 13:40:02 [Information] Waiting 15 seconds...
+2026-07-20 13:40:17 [Information] ===== Test Finished =====
+2026-07-20 13:51:17.889 +07:00 [INF] ========== Start Test ==========
+2026-07-20 13:51:23.046 +07:00 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 13:51:23.094 +07:00 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 13:51:23.212 +07:00 [INF] Find Element: By.Name: email
+2026-07-20 13:51:23.228 +07:00 [INF] Type: 0909890099
+2026-07-20 13:51:26.751 +07:00 [INF] Find Element: By.Name: password
+2026-07-20 13:51:26.773 +07:00 [INF] Type: D123456789
+2026-07-20 13:51:30.234 +07:00 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 13:51:36.113 +07:00 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 13:51:51.305 +07:00 [INF] ========== End Test ==========
+2026-07-20 14:04:18.134 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:04:24.630 +07:00 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:04:24.685 +07:00 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:04:24.811 +07:00 [INF] Find Element: By.Name: email
+2026-07-20 14:04:24.829 +07:00 [INF] Type: 0909890099
+2026-07-20 14:04:28.329 +07:00 [INF] Find Element: By.Name: password
+2026-07-20 14:04:28.347 +07:00 [INF] Type: D123456789
+2026-07-20 14:04:31.793 +07:00 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:04:39.456 +07:00 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:04:54.643 +07:00 [INF] ========== End Test ==========
+2026-07-20 14:05:23.180 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:05:29.167 +07:00 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:05:29.218 +07:00 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:05:29.338 +07:00 [INF] Find Element: By.Name: email
+2026-07-20 14:05:29.355 +07:00 [INF] Type: 0909890099
+2026-07-20 14:05:35.029 +07:00 [INF] Find Element: By.Name: password
+2026-07-20 14:05:35.675 +07:00 [INF] Type: D123456789
+2026-07-20 14:05:41.228 +07:00 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:05:43.484 +07:00 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:05:58.644 +07:00 [INF] ========== End Test ==========
+2026-07-20 14:11:00.920 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:11:38.501 +07:00 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:11:38.552 +07:00 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:11:38.668 +07:00 [INF] Find Element: By.Name: email
+2026-07-20 14:11:38.684 +07:00 [INF] Type: 0909890099
+2026-07-20 14:11:45.036 +07:00 [INF] Find Element: By.Name: password
+2026-07-20 14:11:45.052 +07:00 [INF] Type: D123456789
+2026-07-20 14:11:50.554 +07:00 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:11:52.689 +07:00 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:12:07.916 +07:00 [INF] ========== End Test ==========
+2026-07-20 14:12:40.280 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:13:23.940 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:14:23.562 +07:00 [INF] ========== Start Test ==========
+2026-07-20 14:17:39.918 [INF] ========== Start Test ==========
+2026-07-20 14:17:45.371 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:17:45.425 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:17:45.550 [INF] Find Element: By.Name: email
+2026-07-20 14:17:45.567 [INF] Type: 0909890099
+2026-07-20 14:17:52.008 [INF] Find Element: By.Name: password
+2026-07-20 14:17:52.023 [INF] Type: D123456789
+2026-07-20 14:17:57.656 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:17:57.714 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:18:12.903 [INF] ========== End Test ==========
+2026-07-20 14:18:23.718 [INF] ========== Start Test ==========
+2026-07-20 14:18:33.147 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:18:33.200 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:18:33.316 [INF] Find Element: By.Name: email
+2026-07-20 14:18:33.333 [INF] Type: 0909890099
+2026-07-20 14:18:38.842 [INF] Find Element: By.Name: password
+2026-07-20 14:18:38.857 [INF] Type: D123456789
+2026-07-20 14:18:44.313 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:19:14.276 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:19:29.405 [INF] ========== End Test ==========
+2026-07-20 14:39:07.629 [INF] ========== Start Test ==========
+2026-07-20 14:39:23.514 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:39:23.563 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:39:23.689 [INF] Find Element: By.Name: email
+2026-07-20 14:39:23.706 [INF] Type: 0909890099
+2026-07-20 14:39:29.208 [INF] Find Element: By.Name: password
+2026-07-20 14:39:29.226 [INF] Type: D123456789
+2026-07-20 14:39:34.709 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:39:50.026 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:40:05.225 [INF] ========== End Test ==========
+2026-07-20 14:41:35.217 [INF] ========== Start Test ==========
+2026-07-20 14:41:40.721 [INF] Waiting for loading to disappear...
+2026-07-20 14:41:40.739 [INF] Loading disappeared.
+2026-07-20 14:41:40.741 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:41:40.789 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:41:40.902 [INF] Find Element: By.Name: email
+2026-07-20 14:41:40.916 [INF] Type: 0909890099
+2026-07-20 14:41:47.366 [INF] Find Element: By.Name: password
+2026-07-20 14:41:47.382 [INF] Type: D123456789
+2026-07-20 14:41:52.894 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:41:52.930 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:42:08.086 [INF] ========== End Test ==========
+2026-07-20 14:43:35.829 [INF] ========== Start Test ==========
+2026-07-20 14:44:22.286 [INF] Waiting for loading to disappear...
+2026-07-20 14:44:22.305 [INF] Loading disappeared.
+2026-07-20 14:44:22.307 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 14:44:22.355 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 14:44:22.456 [INF] Find Element: By.Name: email
+2026-07-20 14:44:22.471 [INF] Type: 0909890099
+2026-07-20 14:44:27.977 [INF] Find Element: By.Name: password
+2026-07-20 14:44:27.992 [INF] Type: D123456789
+2026-07-20 14:44:34.339 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 14:44:39.629 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 14:44:59.826 [INF] ========== End Test ==========
+2026-07-20 15:10:37.674 [INF] ========== Start Test ==========
+2026-07-20 15:10:43.350 [INF] Waiting for loading to disappear...
+2026-07-20 15:10:43.615 [INF] Loading disappeared.
+2026-07-20 15:10:43.620 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:10:44.797 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:10:45.290 [INF] Find Element: By.Name: email
+2026-07-20 15:10:45.321 [INF] Type: 0909890099
+2026-07-20 15:10:51.171 [INF] Find Element: By.Name: password
+2026-07-20 15:10:51.202 [INF] Type: D123456789
+2026-07-20 15:10:56.987 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:10:57.049 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:11:27.342 [INF] ========== End Test ==========
+2026-07-20 15:13:39.499 [INF] ========== Start Test ==========
+2026-07-20 15:13:45.414 [INF] Waiting for loading to disappear...
+2026-07-20 15:13:45.442 [INF] Loading disappeared.
+2026-07-20 15:13:45.447 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:13:45.631 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:13:45.886 [INF] Find Element: By.Name: email
+2026-07-20 15:13:45.914 [INF] Type: 0909890099
+2026-07-20 15:13:52.611 [INF] Find Element: By.Name: password
+2026-07-20 15:13:52.633 [INF] Type: D123456789
+2026-07-20 15:13:58.458 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:13:58.527 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:14:28.823 [INF] ========== End Test ==========
+2026-07-20 15:19:14.108 [INF] ========== Start Test ==========
+2026-07-20 15:19:18.136 [INF] Waiting for loading to disappear...
+2026-07-20 15:19:18.793 [INF] Loading disappeared.
+2026-07-20 15:19:18.798 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:19:19.037 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:19:19.411 [INF] Find Element: By.Name: email
+2026-07-20 15:19:19.438 [INF] Type: 0909890099
+2026-07-20 15:19:26.400 [INF] Find Element: By.Name: password
+2026-07-20 15:19:26.439 [INF] Type: D123456789
+2026-07-20 15:19:32.200 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:19:32.280 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:20:02.613 [INF] ========== End Test ==========
+2026-07-20 15:33:08.183 [INF] ========== Start Test ==========
+2026-07-20 15:33:12.717 [INF] Waiting for loading to disappear...
+2026-07-20 15:33:12.746 [INF] Loading disappeared.
+2026-07-20 15:33:12.748 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:33:12.864 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:33:13.255 [INF] Find Element: By.Name: email
+2026-07-20 15:33:14.178 [INF] Type: 0909890099
+2026-07-20 15:33:19.969 [INF] Find Element: By.Name: password
+2026-07-20 15:33:19.987 [INF] Type: D123456789
+2026-07-20 15:33:25.508 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:33:25.544 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:33:55.742 [INF] ========== End Test ==========
+2026-07-20 15:39:43.893 [INF] ========== Start Test ==========
+2026-07-20 15:39:49.789 [INF] Waiting for loading to disappear...
+2026-07-20 15:39:49.813 [INF] Loading disappeared.
+2026-07-20 15:39:49.815 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:39:49.875 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:39:50.027 [INF] Find Element: By.Name: email
+2026-07-20 15:39:50.076 [INF] Type: 0909890099
+2026-07-20 15:39:55.632 [INF] Find Element: By.Name: password
+2026-07-20 15:39:55.648 [INF] Type: D123456789
+2026-07-20 15:40:01.159 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:40:01.196 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:40:31.387 [INF] ========== End Test ==========
+2026-07-20 15:50:32.766 [INF] ========== Start Test ==========
+2026-07-20 15:50:37.200 [INF] Wait: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:50:38.952 [INF] Find: By.Name: email
+2026-07-20 15:50:41.622 [INF] Find: By.Name: password
+2026-07-20 15:50:43.988 [INF] Wait: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:51:15.261 [INF] ========== End Test ==========
+2026-07-20 15:54:12.258 [INF] ========== Start Test ==========
+2026-07-20 15:54:15.727 [INF] Waiting for loading to disappear...
+2026-07-20 15:54:16.326 [INF] Loading disappeared.
+2026-07-20 15:54:16.329 [INF] Wait For Element: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:54:16.463 [INF] Click: <div> Text='Tài khoản'
+2026-07-20 15:54:17.354 [INF] Find Element: By.Name: email
+2026-07-20 15:54:18.334 [INF] Type: 0909890099
+2026-07-20 15:54:20.274 [INF] Find Element: By.Name: password
+2026-07-20 15:54:20.290 [INF] Type: D123456789
+2026-07-20 15:54:21.909 [INF] Wait For Element: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 15:54:21.942 [INF] Click: <div> Text='Đăng nhập'
+2026-07-20 15:54:52.636 [INF] ========== End Test ==========
+2026-07-20 15:59:18.728 [INF] ========== Start Test ==========
+2026-07-20 15:59:26.560 [INF] Wait: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 15:59:28.539 [INF] Find: By.Name: email
+2026-07-20 15:59:31.034 [INF] Find: By.Name: password
+2026-07-20 15:59:33.312 [INF] Wait: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 16:00:04.073 [INF] ========== End Test ==========
+2026-07-20 16:28:51.687 [INF] ========== Start Test ==========
+2026-07-20 16:29:00.129 [INF] Wait: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 16:29:01.271 [INF] Find: By.Name: email
+2026-07-20 16:29:03.712 [INF] Find: By.Name: password
+2026-07-20 16:29:05.905 [INF] Wait: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 16:29:36.856 [INF] ========== End Test ==========
+2026-07-20 16:35:26.610 [INF] ========== Start Test ==========
+2026-07-20 16:35:34.399 [INF] Wait: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 16:35:35.477 [INF] Wait: By.Name: email
+2026-07-20 16:35:38.020 [INF] Wait: By.Name: password
+2026-07-20 16:35:40.375 [INF] Wait: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 16:36:15.893 [INF] ========== Start Test ==========
+2026-07-20 16:36:23.376 [INF] Wait: By.CssSelector: .signInPage-module__inActive___QYpwy
+2026-07-20 16:36:24.394 [INF] Wait: By.Name: email
+2026-07-20 16:36:26.762 [INF] Wait: By.Name: password
+2026-07-20 16:36:29.311 [INF] Wait: By.CssSelector: body > div:nth-child(8) > main > div:nth-child(3) form > div:nth-child(3)
+2026-07-20 16:37:00.213 [INF] ========== End Test ==========
+2026-07-20 16:42:32.662 [INF] ========== Start Test ==========
+2026-07-20 16:43:07.891 [INF] ========== End Test ==========
